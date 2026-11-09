@@ -140,6 +140,14 @@
       "929096957": {
         "label": "Saturday 07.11Saturday 7 NovemberTimepiece Nightclub",
         "status": "available"
+      },
+      "126377183": {
+        "label": "Boujee 10.11Tuesday 10 NovemberTimepiece Nightclub",
+        "status": "available"
+      },
+      "880467285": {
+        "label": "SWAG 2 The Bieber Edition Ft. Live TributeThursday 12 NovemberTimepiece Nightclub",
+        "status": "available"
       }
     }
   },
@@ -191,6 +199,10 @@
       },
       "440861291": {
         "label": "DB: Cavern TuesdayTuesday 10 NovemberCavern, Exeter",
+        "status": "available"
+      },
+      "306872706": {
+        "label": "Social - CountryTuesday 10 NovemberCavern, Exeter",
         "status": "available"
       }
     }
