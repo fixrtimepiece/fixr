@@ -196,6 +196,14 @@
       "200663156": {
         "label": "Wednesday 25.11Wednesday 25 NovemberTimepiece Nightclub",
         "status": "available"
+      },
+      "396421649": {
+        "label": "SKETCH 27.11Friday 27 NovemberTimepiece Nightclub",
+        "status": "available"
+      },
+      "720480288": {
+        "label": "Saturday 28.11Saturday 28 NovemberTimepiece Nightclub",
+        "status": "available"
       }
     }
   },
@@ -263,6 +271,10 @@
       },
       "369194622": {
         "label": "Cavern Wristband ticketThursday 26 NovemberCavern, Exeter",
+        "status": "available"
+      },
+      "141000829": {
+        "label": "ParadiseFriday 4 DecemberCavern, Exeter",
         "status": "available"
       }
     }
